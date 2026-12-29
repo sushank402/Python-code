@@ -47,7 +47,7 @@ else :
 
 #Wap to check if a number is a multiple of 7 or not
 
-number = int(input("enter any number to check for the multiple of 7"))
+number = int(input("enter any number to check for the multiple of 7 : "))
 
 if(number % 7 == 0):
      print("The number is a multiple of 7")
